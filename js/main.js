@@ -49,6 +49,8 @@
   };
   burger?.addEventListener('click', () => setMenu(!menuOpen));
   addEventListener('keydown', (e) => { if (e.key === 'Escape' && menuOpen) setMenu(false); });
+  // venster breder gemaakt: open uitklapmenu weer sluiten
+  matchMedia('(min-width: 1240px)').addEventListener('change', (e) => { if (e.matches && menuOpen) setMenu(false); });
 
   /* ---------- pagina-overgangen ---------- */
   const pt = $('.pt');
