@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Florence Beeuwsaert · interieurontwerp op maat in Roeselare</title>
+<meta name="claude:search" content="Mockup van een portfolio-website voor een interieurontwerper in Roeselare. Pagina's met hero, concept, projectenraster met filters, werkwijze in vijf stappen, over mij en contactformulier. Warm bordeaux, crème en oranje met soepele scroll-animaties.">
+<meta name="description" content="Florence Beeuwsaert ontwerpt warme, doordachte interieurs op maat in Roeselare. In elk interieur schuilt één persoonlijke droom.">
+<meta name="theme-color" content="#391515">
+<link rel="icon" href="img/stamp.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/site.css">
+<script>document.documentElement.classList.add('js');setTimeout(function(){if(!window.__fb)document.documentElement.classList.add('show-all')},4500)</script>
+</head>
+<body class="bg-cr text-bo">
+<div class="pt" aria-hidden="true"><img src="img/stamp.svg" alt="" class="w-40 md:w-56"></div>
+<div id="cur" aria-hidden="true"><span></span></div>
+
+<header id="hdr" class="fixed inset-x-0 top-0 z-[60]">
+  <div class="flex h-[76px] items-center justify-between px-5 md:px-10">
+    <a href="index.html" aria-label="Florence Beeuwsaert, naar de startpagina" data-magnetic><img src="img/logo-oranje.png" alt="FB logo" class="h-7 w-auto md:h-8"></a>
+    <div class="flex items-center gap-8 md:gap-10 md:ml-auto"><nav class="lab hidden items-center gap-8 md:flex" aria-label="Hoofdmenu"><a class="nl" href="projecten.html">Projecten</a><a class="nl" href="index.html#werkwijze">Werkwijze</a><a class="nl" href="index.html#over-mij">Over mij</a><a class="nl" href="contact.html">Contact</a></nav>
+      <a href="contact.html" class="btn btn-solid hidden md:inline-flex" data-magnetic>Plan kennismaking</a>
+      <button id="burger" class="burger md:hidden" aria-expanded="false" aria-controls="menu" aria-label="Menu openen"><i></i><i></i></button>
+    </div>
+  </div>
+</header>
+
+<div id="menu" class="fixed inset-0 z-[55] flex flex-col justify-between bg-bo px-5 pb-8 pt-28 text-cr md:hidden" aria-hidden="true">
+  <nav class="flex flex-col gap-1" aria-label="Mobiel menu"><a href="projecten.html" class="m-link block font-display font-light text-[clamp(2.6rem,12vw,5rem)] leading-[1.05] overflow-hidden"><span class="block">Projecten</span></a><a href="index.html#werkwijze" class="m-link block font-display font-light text-[clamp(2.6rem,12vw,5rem)] leading-[1.05] overflow-hidden"><span class="block">Werkwijze</span></a><a href="index.html#over-mij" class="m-link block font-display font-light text-[clamp(2.6rem,12vw,5rem)] leading-[1.05] overflow-hidden"><span class="block">Over mij</span></a><a href="contact.html" class="m-link block font-display font-light text-[clamp(2.6rem,12vw,5rem)] leading-[1.05] overflow-hidden"><span class="block">Contact</span></a></nav>
+  <div class="m-foot">
+    <p class="lab mb-3 text-sa">Interior that makes you smile</p>
+    <a href="contact.html" class="btn btn-cream w-full">Plan kennismaking</a>
+  </div>
+</div>
+
+<main id="main">
+
+<!-- HERO -->
+<section class="hero grid min-h-[100svh] md:grid-cols-2" aria-label="Introductie">
+  <div class="relative flex min-h-[74svh] flex-col justify-between bg-bo px-5 pb-8 pt-32 text-cr md:min-h-0 md:px-12 md:pb-12 md:pt-40">
+    <h1 class="hero-name font-display text-[clamp(3.4rem,6.7vw,7.8rem)] font-light uppercase leading-[.94] text-or">
+      <span class="sr-only">Florence Beeuwsaert</span>
+      <span class="line" aria-hidden="true"><span class="ln">Flo</span></span>
+      <span class="line" aria-hidden="true"><span class="ln pl-[.9em]">rence</span></span>
+      <span class="line" aria-hidden="true"><span class="ln pl-[.2em]">Beeu</span></span>
+      <span class="line" aria-hidden="true"><span class="ln pl-[1.1em]">wsaert</span></span>
+    </h1>
+    <div class="hero-meta mt-10 flex items-end justify-between gap-6">
+      <p class="lab">Interieurontwerp op maat<br>Roeselare</p>
+      <a href="#concept" class="lab flex items-center gap-3" data-scrollto>Scroll <span class="grid h-10 w-10 place-items-center rounded-[28px] border-[1.5px] border-cr/70"><svg width="12" height="14" viewBox="0 0 12 14" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M6 0v12M1 7l5 6 5-6"/></svg></span></a>
+    </div>
+  </div>
+
+  <div class="relative flex flex-col gap-8 overflow-hidden bg-sa px-5 pb-10 pt-12 text-bo md:px-12 md:pb-12 md:pt-36">
+    <p class="hero-slogan max-w-[9em] font-display text-[clamp(2rem,3.6vw,3.8rem)] font-light italic leading-[1.02]" style="font-variation-settings:'SOFT' 100,'WONK' 1">Interior that makes you smile</p>
+    <div class="relative ml-auto w-[88%] flex-1 md:w-[78%]" style="min-height:300px">
+      <div class="hero-img rad absolute inset-0 overflow-hidden" data-parallax-wrap>
+        <img src="img/r8.jpg" alt="Studio onder de nok met warme balken en een zonsondergang door het dakraam" class="absolute left-0 top-[-8%] h-[116%] w-full object-cover" data-parallax fetchpriority="high">
+      </div>
+      <div class="hero-stamp absolute -bottom-6 -left-6 w-28 md:-bottom-10 md:-left-20 md:w-48" data-spin><img src="img/stamp.svg" alt="" class="stamp-img"></div>
+    </div>
+    <div class="hero-cta flex flex-wrap gap-3">
+      <a href="projecten.html" class="btn btn-solid" data-magnetic>Bekijk projecten <svg width="18" height="12" viewBox="0 0 18 12" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M0 6h16M11 1l5 5-5 5"/></svg></a>
+      <a href="contact.html" class="btn" data-magnetic>Plan kennismaking</a>
+    </div>
+  </div>
+</section>
+
+<!-- MARQUEE -->
+<div class="overflow-hidden bg-bo py-5 text-cr" aria-hidden="true"><div class="marq"><span class="flex items-center gap-8 pr-8"><span class="font-display text-2xl italic font-light md:text-3xl" style="font-variation-settings:'SOFT' 100,'WONK' 1">Interior that makes you smile</span><img src="img/stamp.svg" alt="" class="h-7 w-auto"></span><span class="flex items-center gap-8 pr-8"><span class="font-display text-2xl italic font-light md:text-3xl" style="font-variation-settings:'SOFT' 100,'WONK' 1">Interior that makes you smile</span><img src="img/stamp.svg" alt="" class="h-7 w-auto"></span><span class="flex items-center gap-8 pr-8"><span class="font-display text-2xl italic font-light md:text-3xl" style="font-variation-settings:'SOFT' 100,'WONK' 1">Interior that makes you smile</span><img src="img/stamp.svg" alt="" class="h-7 w-auto"></span><span class="flex items-center gap-8 pr-8"><span class="font-display text-2xl italic font-light md:text-3xl" style="font-variation-settings:'SOFT' 100,'WONK' 1">Interior that makes you smile</span><img src="img/stamp.svg" alt="" class="h-7 w-auto"></span><span class="flex items-center gap-8 pr-8"><span class="font-display text-2xl italic font-light md:text-3xl" style="font-variation-settings:'SOFT' 100,'WONK' 1">Interior that makes you smile</span><img src="img/stamp.svg" alt="" class="h-7 w-auto"></span><span class="flex items-center gap-8 pr-8"><span class="font-display text-2xl italic font-light md:text-3xl" style="font-variation-settings:'SOFT' 100,'WONK' 1">Interior that makes you smile</span><img src="img/stamp.svg" alt="" class="h-7 w-auto"></span><span class="flex items-center gap-8 pr-8"><span class="font-display text-2xl italic font-light md:text-3xl" style="font-variation-settings:'SOFT' 100,'WONK' 1">Interior that makes you smile</span><img src="img/stamp.svg" alt="" class="h-7 w-auto"></span><span class="flex items-center gap-8 pr-8"><span class="font-display text-2xl italic font-light md:text-3xl" style="font-variation-settings:'SOFT' 100,'WONK' 1">Interior that makes you smile</span><img src="img/stamp.svg" alt="" class="h-7 w-auto"></span></div></div>
+
+<!-- CONCEPT -->
+<section id="concept" class="bg-cr py-28 md:py-44" aria-labelledby="concept-h">
+  <div class="mx-auto max-w-[1500px] px-5 md:px-10">
+    <p class="lab mb-10" data-reveal>Het concept</p>
+    <h2 id="concept-h" class="h-xl max-w-[13em]" data-words>In elk interieur schuilt één <em>persoonlijke droom</em></h2>
+    <div class="mt-20 grid items-start gap-14 md:mt-28 md:grid-cols-12">
+      <div class="md:col-span-5">
+        <p class="max-w-[28em] text-xl md:text-2xl" data-reveal>Een open haard, een cinemaruimte, een discotoilet. In elk project verwerk ik dat ene verborgen droomelement dat jouw huis echt van jou maakt.</p>
+        <p class="mt-10 font-display text-3xl font-light leading-tight md:text-5xl" data-reveal style="font-variation-settings:'SOFT' 100">Misschien wordt het wel een <br class="hidden md:block"><span class="rot text-or" aria-live="off"><span>open haard</span><span>cinemaruimte</span><span>discotoilet</span><span>leeshoek</span></span></p>
+        <div class="mt-12" data-reveal><a href="contact.html" class="btn btn-solid" data-magnetic>Vertel mij jouw droom <svg width="18" height="12" viewBox="0 0 18 12" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M0 6h16M11 1l5 5-5 5"/></svg></a></div>
+      </div>
+      <div class="relative md:col-span-6 md:col-start-7">
+        <div class="rad relative aspect-[4/5] w-[78%] overflow-hidden" data-parallax-wrap><img src="img/r6.jpg" alt="Badkamer met ronde spiegels" class="absolute left-0 top-[-8%] h-[116%] w-full object-cover" data-parallax loading="lazy"></div>
+        <div class="rad absolute -bottom-10 right-0 aspect-[3/4] w-[46%] overflow-hidden border-[6px] border-cr md:-bottom-16" data-parallax-wrap data-speed="1.6"><img src="img/r9.jpg" alt="Slaapkamer met dakramen" class="absolute left-0 top-[-8%] h-[116%] w-full object-cover" data-parallax loading="lazy"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTEN -->
+<section id="projecten" class="bg-sa py-24 md:py-36" aria-labelledby="proj-h">
+  <div class="mx-auto max-w-[1500px] px-5 md:px-10">
+    <div class="mb-14 flex flex-wrap items-end justify-between gap-8">
+      <div><p class="lab mb-6" data-reveal>Projecten</p><h2 id="proj-h" class="h-lg max-w-[11em]" data-reveal>Een kijkje in mijn <em>ontwerpen</em></h2></div>
+      <a href="projecten.html" class="btn" data-magnetic data-reveal>Alle projecten <svg width="18" height="12" viewBox="0 0 18 12" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M0 6h16M11 1l5 5-5 5"/></svg></a>
+    </div>
+    <div class="bento" data-stagger><button type="button" class="pcard" data-project data-cat="woning" data-name="In 't Wilde Weg" data-plaats="Roeselare" data-catl="Woning" data-img="img/r4.jpg" data-alt="Keuken met kookeiland onder een rietgedekt dak" data-cursor="Bekijk droom" style="--span:7">
+  <span class="ph"><img src="img/r4.jpg" alt="Keuken met kookeiland onder een rietgedekt dak" loading="lazy" data-pimg></span>
+  <span class="cap"><span><span class="lab tag mb-3 inline-block">Woning</span><span class="block"><h3>In 't Wilde Weg</h3></span><span class="lab mt-1 block opacity-90">Roeselare</span></span><span class="lab tag hidden sm:inline-block">Bekijk droom</span></span>
+</button><button type="button" class="pcard" data-project data-cat="woning" data-name="Leefruimte" data-plaats="Roeselare" data-catl="Woning" data-img="img/r5.jpg" data-alt="Leefruimte met houten boekenkast en gordijnen" data-cursor="Bekijk droom" style="--span:5">
+  <span class="ph"><img src="img/r5.jpg" alt="Leefruimte met houten boekenkast en gordijnen" loading="lazy" data-pimg></span>
+  <span class="cap"><span><span class="lab tag mb-3 inline-block">Woning</span><span class="block"><h3>Leefruimte</h3></span><span class="lab mt-1 block opacity-90">Roeselare</span></span><span class="lab tag hidden sm:inline-block">Bekijk droom</span></span>
+</button><button type="button" class="pcard" data-project data-cat="badkamer" data-name="Badkamer" data-plaats="Sint-Lievens-Houtem" data-catl="Badkamer" data-img="img/r6.jpg" data-alt="Badkamer met ronde spiegels en glazen wand" data-cursor="Bekijk droom" style="--span:5">
+  <span class="ph"><img src="img/r6.jpg" alt="Badkamer met ronde spiegels en glazen wand" loading="lazy" data-pimg></span>
+  <span class="cap"><span><span class="lab tag mb-3 inline-block">Badkamer</span><span class="block"><h3>Badkamer</h3></span><span class="lab mt-1 block opacity-90">Sint-Lievens-Houtem</span></span><span class="lab tag hidden sm:inline-block">Bekijk droom</span></span>
+</button><button type="button" class="pcard" data-project data-cat="badkamer" data-name="Badkamer II" data-plaats="Sint-Lievens-Houtem" data-catl="Badkamer" data-img="img/r7.jpg" data-alt="Badkamer met roomkleurige afwerking" data-cursor="Bekijk droom" style="--span:7">
+  <span class="ph"><img src="img/r7.jpg" alt="Badkamer met roomkleurige afwerking" loading="lazy" data-pimg></span>
+  <span class="cap"><span><span class="lab tag mb-3 inline-block">Badkamer</span><span class="block"><h3>Badkamer II</h3></span><span class="lab mt-1 block opacity-90">Sint-Lievens-Houtem</span></span><span class="lab tag hidden sm:inline-block">Bekijk droom</span></span>
+</button></div>
+  </div>
+</section>
+
+<!-- WERKWIJZE -->
+<section id="werkwijze" class="bg-cr py-24 md:py-40" aria-labelledby="ww-h">
+  <div class="mx-auto grid max-w-[1500px] gap-14 px-5 md:grid-cols-12 md:px-10">
+    <div class="md:col-span-5">
+      <div class="md:sticky md:top-32">
+        <p class="lab mb-6" data-reveal>Werkwijze</p>
+        <h2 id="ww-h" class="h-lg" data-reveal>Van eerste babbel tot <em>oplevering</em></h2>
+        <p class="mt-8 max-w-[24em] text-lg" data-reveal>Vijf stappen, één vast aanspreekpunt. Ik loop het hele traject met je mee.</p>
+      </div>
+    </div>
+    <div class="md:col-span-7 md:col-start-6" data-reveal><div class="step" data-step>
+  <button class="step-h" aria-expanded="false" aria-controls="sb0" id="sh0"><span class="n">01</span><span class="t">Kennismaking</span><span class="pl" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 14 14" stroke="currentColor" stroke-width="1.6"><path d="M7 0v14M0 7h14"/></svg></span></button>
+  <div class="step-b" id="sb0" role="region" aria-labelledby="sh0"><p>Een vrijblijvend gesprek over jouw plannen, stijl en budget. Ik luister, jij droomt hardop.</p></div>
+</div><div class="step" data-step>
+  <button class="step-h" aria-expanded="false" aria-controls="sb1" id="sh1"><span class="n">02</span><span class="t">Voorontwerp</span><span class="pl" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 14 14" stroke="currentColor" stroke-width="1.6"><path d="M7 0v14M0 7h14"/></svg></span></button>
+  <div class="step-b" id="sb1" role="region" aria-labelledby="sh1"><p>Eerste ideeën en sfeerbeelden, met ruimte voor jouw droom. Hier verschijnt het verborgen element voor het eerst.</p></div>
+</div><div class="step" data-step>
+  <button class="step-h" aria-expanded="false" aria-controls="sb2" id="sh2"><span class="n">03</span><span class="t">Definitief ontwerp</span><span class="pl" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 14 14" stroke="currentColor" stroke-width="1.6"><path d="M7 0v14M0 7h14"/></svg></span></button>
+  <div class="step-b" id="sb2" role="region" aria-labelledby="sh2"><p>Plannen, materialen en renders tot in detail, zodat je precies ziet hoe jouw interieur gaat aanvoelen.</p></div>
+</div><div class="step" data-step>
+  <button class="step-h" aria-expanded="false" aria-controls="sb3" id="sh3"><span class="n">04</span><span class="t">Uitvoering</span><span class="pl" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 14 14" stroke="currentColor" stroke-width="1.6"><path d="M7 0v14M0 7h14"/></svg></span></button>
+  <div class="step-b" id="sb3" role="region" aria-labelledby="sh3"><p>Ik volg op en stuur bij, zodat alles loopt zoals afgesproken. Jij hoeft je nergens zorgen over te maken.</p></div>
+</div><div class="step" data-step>
+  <button class="step-h" aria-expanded="false" aria-controls="sb4" id="sh4"><span class="n">05</span><span class="t">Oplevering</span><span class="pl" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 14 14" stroke="currentColor" stroke-width="1.6"><path d="M7 0v14M0 7h14"/></svg></span></button>
+  <div class="step-b" id="sb4" role="region" aria-labelledby="sh4"><p>Jouw interieur, klaar om elke dag voor een glimlach te zorgen.</p></div>
+</div></div>
+  </div>
+</section>
+
+<!-- OVER MIJ & VISIE -->
+<section id="over-mij" class="grid md:grid-cols-2" aria-labelledby="over-h">
+  <div class="bg-sa p-5 md:p-12"><div class="rad relative h-full min-h-[420px] overflow-hidden md:min-h-[720px]" data-parallax-wrap><img src="img/r5.jpg" alt="Render van een leefruimte met houten boekenkast" class="absolute left-0 top-[-8%] h-[116%] w-full object-cover" data-parallax loading="lazy"></div></div>
+  <div class="flex flex-col justify-center bg-bo px-5 py-20 text-cr md:px-16 md:py-28">
+    <p class="lab mb-6 text-sa" data-reveal>Over mij</p>
+    <h2 id="over-h" class="h-lg" data-reveal>Hallo, ik ben <em class="text-or">Florence</em></h2>
+    <p class="mt-8 max-w-[30em] text-lg md:text-xl" data-reveal>Interieur op maat, met een knipoog. Ik ontwerp warme, doordachte interieurs vanuit Roeselare. Vriendelijk, vrijblijvend en met een glimlach: ik loop het hele traject met je mee.</p>
+    <div class="rad mt-10 max-w-[32em] bg-sa p-7 text-bo md:p-9" data-reveal>
+      <p class="lab mb-3">Mijn visie</p>
+      <p class="font-display text-2xl font-light leading-snug md:text-3xl" style="font-variation-settings:'SOFT' 100">Een interieur is pas af als het jouw <em>persoonlijke droom</em> verstopt heeft. Die zoeken we samen.</p>
+    </div>
+    <ul class="mt-10 flex flex-wrap gap-3" data-stagger aria-label="Kernwoorden">
+      <li class="chip pointer-events-none">Vrolijk</li><li class="chip pointer-events-none">Professioneel</li><li class="chip pointer-events-none">Vertrouwen</li><li class="chip pointer-events-none">Speels</li><li class="chip pointer-events-none">Design</li>
+    </ul>
+    <div class="mt-12" data-reveal><a href="contact.html" class="btn btn-cream" data-magnetic>Plan een kennismaking <svg width="18" height="12" viewBox="0 0 18 12" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M0 6h16M11 1l5 5-5 5"/></svg></a></div>
+  </div>
+</section>
+
+<section class="bg-or text-bo" aria-labelledby="cta-h">
+  <div class="mx-auto grid min-h-[78svh] max-w-[1500px] place-items-center px-5 py-24 text-center md:px-10">
+    <div>
+      <p class="lab mb-8" data-reveal>Laten we praten</p>
+      <h2 id="cta-h" class="h-xl mx-auto max-w-[11em]" data-reveal>Welke <em>persoonlijke droom</em> schuilt er bij jou?</h2>
+      <div class="mt-12" data-reveal><a href="contact.html" class="btn btn-solid !h-16 !px-10" data-magnetic data-cursor="Vertel">Plan een kennismaking <svg width="18" height="12" viewBox="0 0 18 12" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M0 6h16M11 1l5 5-5 5"/></svg></a></div>
+      <p class="mt-6 text-base opacity-80" data-reveal>Een kennismaking is altijd vrijblijvend.</p>
+    </div>
+  </div>
+</section>
+
+</main>
+<footer class="bg-bo text-cr">
+  <div class="mx-auto max-w-[1500px] px-5 pb-8 pt-20 md:px-10">
+    <p class="font-display text-[clamp(2.4rem,9.4vw,10rem)] font-light uppercase leading-[.92] tracking-[-.02em]" style="font-variation-settings:'SOFT' 100" data-reveal>Florence<br>Beeuwsaert</p>
+    <div class="mt-16 grid gap-10 md:grid-cols-4">
+      <div><p class="lab mb-3 text-sa">Interieurontwerp</p><p>Interieurontwerp op maat<br>Roeselare</p></div>
+      <div><p class="lab mb-3 text-sa">Contact</p><p><a class="nl" href="mailto:florence.beeuwsaert@gmail.com">florence.beeuwsaert@gmail.com</a><br><a class="nl" href="tel:+32472307201">0472 30 72 01</a></p></div>
+      <div><p class="lab mb-3 text-sa">Menu</p><p class="flex flex-col"><a class="nl w-fit" href="projecten.html">Projecten</a><a class="nl w-fit" href="index.html#werkwijze">Werkwijze</a><a class="nl w-fit" href="index.html#over-mij">Over mij</a><a class="nl w-fit" href="contact.html">Contact</a></p></div>
+      <div class="md:text-right"><a href="#main" class="btn btn-dark" data-top>Terug naar boven ↑</a></div>
+    </div>
+    <div class="mt-16 flex flex-wrap items-center justify-between gap-4 border-t border-cr/20 pt-6 text-sm opacity-80"><p>© 2026 Florence Beeuwsaert</p><p class="lab">Interior that makes you smile</p></div>
+  </div>
+</footer>
+<script src="js/gsap.min.js"></script>
+<script src="js/ScrollTrigger.min.js"></script>
+<script src="js/lenis.min.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
